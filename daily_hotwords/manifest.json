@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-10-07T12:06:51+0800",
+  "updatedAt": "2026-10-11T10:54:17+0800",
   "currentFile": "words.json",
   "libraryFile": "library.json",
-  "sourceFile": "archive/2026/10/2026-10-07.json",
+  "sourceFile": "archive/2026/10/2026-10-11.json",
   "archivePattern": "archive/YYYY/MM/YYYY-MM-DD.json",
   "wordCount": 10
 }
